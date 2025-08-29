@@ -1,0 +1,21 @@
+{
+  "name": "recruitmentapk-ab-test",
+  "version": "1.0.0",
+  "description": "RecruitmentAPK A/B Test with Netlify Edge Functions",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "netlify dev",
+    "deploy": "netlify deploy --prod",
+    "analytics": "node scripts/analytics.js",
+    "validate": "node scripts/validate.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
